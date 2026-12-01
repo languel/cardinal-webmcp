@@ -23,7 +23,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release download classroom-v4 --repo "$GITHUB_REPOSITORY" --pattern cardinal-wasm.tar.gz
+          gh release download classroom-v5 --repo "$GITHUB_REPOSITORY" --pattern cardinal-wasm.tar.gz
           sha256sum --check classroom/cardinal-wasm.sha256
       - name: Assemble the classroom site
         run: |
@@ -35,6 +35,7 @@ jobs:
           cp classroom/rack-redirect.html _site/rack/index.html
           cp LICENSE _site/LICENSE.txt
           cp patches/fm-filter-sequence.vcv classroom/fm-filter-sequence.html _site/rack/
+          cp patches/{browser-transport,code-cv,glsl-sound,glsl-visualizer,strudel,strudel-io,strudel-visuals,visual-code}-demo.vcv _site/rack/
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site

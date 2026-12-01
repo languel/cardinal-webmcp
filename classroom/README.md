@@ -19,15 +19,15 @@ See the [license](../LICENSE) and the [upstream project](https://github.com/DIST
 
 ## Live coding and performance
 
-Build the browser version of CardinalNative from this source to use the
+The `classroom-v5` browser bundle includes the
 [livecode collection by languel](../docs/CARDINAL-MODULES.md#livecode).
 Search for **livecode** in the module browser to find Code, GLSL, p5.js,
 Three.js, Play.core, Strudel, Browser Transport, and Keys. Patches saved with
 these modules under **Cardinal** can still open.
 
-- Open the [Code CV demo](../patches/code-cv-demo.vcv) to try inline JavaScript and rack CV.
+- Open the [Code CV demo](https://languel.github.io/cardinal-webmcp/?patchurl=rack%2Fcode-cv-demo.vcv) to try inline JavaScript and rack CV.
   Patch files store the source and layout. Reopened patches start stopped.
-- Open the [Browser Transport demo](../patches/browser-transport-demo.vcv) to try two
+- Open the [Browser Transport demo](https://languel.github.io/cardinal-webmcp/?patchurl=rack%2Fbrowser-transport-demo.vcv) to try two
   linked Strudel patterns. Start **Run** on the transport, then click ▶ on a
   Strudel panel. Set quantization to **BAR** to queue edits with **Ctrl+Enter**
   and stops with **Ctrl+.** while the current pattern plays through to the downbeat.
